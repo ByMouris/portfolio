@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Mouris — NotiChef</title>
+<link href="mark.svg" rel="icon">
+<link href="style.css" rel="stylesheet">
+<meta name="theme-color" content="#0b1013">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html#top"><img alt="" src="mark.svg">Mouris.</a><nav><a href="index.html#services"><span data-en="Services" data-es="Servicios">Services</span></a><a href="index.html#work"><span data-en="Work" data-es="Proyectos">Work</span></a><a href="index.html#about"><span data-en="About" data-es="Sobre mí">About</span></a><a href="index.html#contact"><span data-en="Contact" data-es="Contacto">Contact</span></a></nav><button aria-label="Change language" id="lang" type="button">ES</button>
+</div></header>
+<main id="top"><section class="wrap section project-page page-chef"><p class="eyebrow"><span data-en="Automation &amp; Tools" data-es="Automatización y herramientas">Automation &amp; Tools</span></p>
+<div class="project-heading">
+<h1 class="project-title"><span data-en="NotiChef" data-es="NotiChef">NotiChef</span></h1>
+<a class="back" href="index.html#card-chef"><span data-en="Back to portfolio" data-es="Volver al portfolio">Back to portfolio</span></a>
+</div>
+<article class="chef-story"><div>
+<h3><span data-en="From Gmail to Telegram" data-es="De Gmail a Telegram">From Gmail to Telegram</span></h3>
+<p><span data-en="A chef has 15 minutes of exclusive access to a new request. I built a Google Apps Script that checks incoming emails and sends the key details to a private Telegram chat." data-es="Un chef tiene 15 minutos de acceso exclusivo a una nueva solicitud. Con Google Apps Script automaticé la revisión de los correos y el envío de los datos clave a un chat privado de Telegram.">A chef has 15 minutes of exclusive access to a new request. I built a Google Apps Script that checks incoming emails and sends the key details to a private Telegram chat.</span></p>
+<figure><a class="open-photo" data-photo="1" href="assets/chef/email.webp" target="_blank" rel="noopener" data-caption-en="Gmail · 12:16" data-caption-es="Gmail · 12:16"><img src="assets/chef/email.webp" data-alt-en="Gmail · 12:16" data-alt-es="Gmail · 12:16" alt="Gmail · 12:16" decoding="async"></a><figcaption><span data-en="Gmail · 12:16" data-es="Gmail · 12:16">Gmail · 12:16</span></figcaption></figure><p class="privacy-note"><span data-en="In this example the email arrived at 12:16. The alert reached Telegram at 12:17. Personal and booking details are omitted." data-es="En este ejemplo, el correo llegó a las 12:16 y la alerta apareció en Telegram a las 12:17. Omití los datos personales y los detalles de la reserva.">In this example the email arrived at 12:16. The alert reached Telegram at 12:17. Personal and booking details are omitted.</span></p>
+</div>
+<figure><a class="open-photo" data-photo="2" href="assets/chef/telegram.webp" target="_blank" rel="noopener" data-caption-en="Telegram · 12:17" data-caption-es="Telegram · 12:17"><img src="assets/chef/telegram.webp" data-alt-en="Telegram · 12:17" data-alt-es="Telegram · 12:17" alt="Telegram · 12:17" decoding="async"></a><figcaption><span data-en="Telegram · 12:17" data-es="Telegram · 12:17">Telegram · 12:17</span></figcaption></figure></article><section class="snippet"><div class="snippet-head">
+<h3><span data-en="Sending the alert" data-es="Envío de la alerta">Sending the alert</span></h3>
+<small>Google Apps Script</small>
+</div>
+<figure class="source-photo"><a class="open-photo" data-photo="3" href="assets/chef/request.webp" target="_blank" rel="noopener" data-caption-en="The Apps Script function that sends a request to Telegram and checks its response." data-caption-es="La función de Apps Script que envía la solicitud a Telegram y comprueba la respuesta."><img loading="lazy" src="assets/chef/request.webp" alt="The Apps Script function that sends a request to Telegram and checks its response." data-alt-en="The Apps Script function that sends a request to Telegram and checks its response." data-alt-es="La función de Apps Script que envía la solicitud a Telegram y comprueba la respuesta." decoding="async"></a><figcaption><span data-en="The Apps Script function that sends a request to Telegram and checks its response." data-es="La función de Apps Script que envía la solicitud a Telegram y comprueba la respuesta.">The Apps Script function that sends a request to Telegram and checks its response.</span></figcaption></figure>
+<details class="code-details"><summary><span data-en="View the alert function" data-es="Ver la función que envía la alerta">View the alert function</span></summary><pre tabindex="0"><code><span class="kd">function</span><span class="w"> </span><span class="nx">enviarMensaje</span><span class="p">(</span><span class="nx">texto</span><span class="p">)</span><span class="w"> </span><span class="p">{</span>
+<span class="w">  </span><span class="kd">const</span><span class="w"> </span><span class="nx">chatID</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="nx">PropertiesService</span><span class="p">.</span><span class="nx">getScriptProperties</span><span class="p">().</span><span class="nx">getProperty</span><span class="p">(</span><span class="s1">'TELEGRAM_CHAT_ID'</span><span class="p">);</span>
+<span class="w">  </span><span class="k">if</span><span class="w"> </span><span class="p">(</span><span class="o">!</span><span class="nx">chatID</span><span class="p">)</span><span class="w"> </span><span class="k">throw</span><span class="w"> </span><span class="ow">new</span><span class="w"> </span><span class="ne">Error</span><span class="p">(</span><span class="s1">'Falta TELEGRAM_CHAT_ID.'</span><span class="p">);</span>
+<span class="w">  </span><span class="nx">telegram</span><span class="p">(</span><span class="s1">'sendMessage'</span><span class="p">,</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">chat_id</span><span class="o">:</span><span class="w"> </span><span class="nx">chatID</span><span class="p">,</span><span class="w"> </span><span class="nx">text</span><span class="o">:</span><span class="w"> </span><span class="nx">texto</span><span class="p">,</span>
+<span class="w">    </span><span class="nx">link_preview_options</span><span class="o">:</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="nx">is_disabled</span><span class="o">:</span><span class="w"> </span><span class="kc">true</span><span class="w"> </span><span class="p">}</span><span class="w"> </span><span class="p">});</span>
+<span class="p">}</span></code></pre></details></section><a class="back text-action section-end" href="index.html#card-chef"><span data-en="Back to portfolio" data-es="Volver al portfolio">Back to portfolio</span></a></section></main>
+<footer class="wrap">Mouris. · Argentina / UTC−3 <a href="#top"><span data-en="Back to top" data-es="Volver arriba">Back to top</span> ↑</a></footer>
+
+
+
+<script src="app.js"></script>
+</body>
+</html>

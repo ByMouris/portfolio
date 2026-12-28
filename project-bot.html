@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Mouris — BotLith</title>
+<link href="mark.svg" rel="icon">
+<link href="style.css" rel="stylesheet">
+<meta name="theme-color" content="#0b1013">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="index.html#top"><img alt="" src="mark.svg">Mouris.</a><nav><a href="index.html#services"><span data-en="Services" data-es="Servicios">Services</span></a><a href="index.html#work"><span data-en="Work" data-es="Proyectos">Work</span></a><a href="index.html#about"><span data-en="About" data-es="Sobre mí">About</span></a><a href="index.html#contact"><span data-en="Contact" data-es="Contacto">Contact</span></a></nav><button aria-label="Change language" id="lang" type="button">ES</button>
+</div></header>
+<main id="top"><section class="wrap section project-page page-bot"><p class="eyebrow"><span data-en="Automation &amp; Tools" data-es="Automatización y herramientas">Automation &amp; Tools</span></p>
+<div class="project-heading">
+<h1 class="project-title"><span data-en="BotLith" data-es="BotLith">BotLith</span></h1>
+<a class="back" href="index.html#card-bot"><span data-en="Back to portfolio" data-es="Volver al portfolio">Back to portfolio</span></a>
+</div>
+<p class="project-lead"><span data-en="I built a Discord bot that counts daily image uploads. Members can check their balance in a private reply. The limit resets at midnight in Argentina." data-es="Creé un bot de Discord que cuenta las imágenes subidas por día. Cada miembro puede consultar su saldo en una respuesta privada. El límite se renueva a medianoche en Argentina.">I built a Discord bot that counts daily image uploads. Members can check their balance in a private reply. The limit resets at midnight in Argentina.</span></p>
+<section class="shot-strip bot-strip"><div class="shot-grid">
+<figure><a class="open-photo" data-photo="1" href="assets/bot/quota.webp" target="_blank" rel="noopener" data-caption-en="The /imagenes command shows the remaining daily quota and the reset time." data-caption-es="El comando /imagenes muestra cuántas imágenes quedan y cuándo se renueva la cuota."><img src="assets/bot/quota.webp" data-alt-en="The /imagenes command shows the remaining daily quota and the reset time." data-alt-es="El comando /imagenes muestra cuántas imágenes quedan y cuándo se renueva la cuota." alt="The /imagenes command shows the remaining daily quota and the reset time." decoding="async"></a><figcaption><span data-en="The /imagenes command shows the remaining daily quota and the reset time." data-es="El comando /imagenes muestra cuántas imágenes quedan y cuándo se renueva la cuota.">The /imagenes command shows the remaining daily quota and the reset time.</span></figcaption></figure><figure><a class="open-photo" data-photo="2" href="assets/bot/invite.webp" target="_blank" rel="noopener" data-caption-en="A private reply to /invitacion. The invite code is hidden." data-caption-es="Respuesta privada a /invitacion. El código de invitación está oculto."><img src="assets/bot/invite.webp" data-alt-en="A private reply to /invitacion. The invite code is hidden." data-alt-es="Respuesta privada a /invitacion. El código de invitación está oculto." alt="A private reply to /invitacion. The invite code is hidden." decoding="async"></a><figcaption><span data-en="A private reply to /invitacion. The invite code is hidden." data-es="Respuesta privada a /invitacion. El código de invitación está oculto.">A private reply to /invitacion. The invite code is hidden.</span></figcaption></figure>
+</div></section><section class="snippet"><div class="snippet-head">
+<h3><span data-en="The private reply" data-es="La respuesta privada">The private reply</span></h3>
+<small>Python · discord.py</small>
+</div>
+<figure class="source-photo"><a class="open-photo" data-photo="3" href="assets/bot/reply.webp" target="_blank" rel="noopener" data-caption-en="BotLith checks roles, formats the remaining quota and replies privately in Discord." data-caption-es="BotLith revisa los roles, muestra la cuota disponible y responde en privado por Discord."><img loading="lazy" src="assets/bot/reply.webp" alt="BotLith checks roles, formats the remaining quota and replies privately in Discord." data-alt-en="BotLith checks roles, formats the remaining quota and replies privately in Discord." data-alt-es="BotLith revisa los roles, muestra la cuota disponible y responde en privado por Discord." decoding="async"></a><figcaption><span data-en="BotLith checks roles, formats the remaining quota and replies privately in Discord." data-es="BotLith revisa los roles, muestra la cuota disponible y responde en privado por Discord.">BotLith checks roles, formats the remaining quota and replies privately in Discord.</span></figcaption></figure>
+<details class="code-details"><summary><span data-en="View the command handler" data-es="Ver el código del comando">View the command handler</span></summary><pre tabindex="0"><code><span class="k">if</span> <span class="n">exempt</span><span class="p">(</span><span class="n">interaction</span><span class="o">.</span><span class="n">user</span><span class="p">):</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="s2">"Podés enviar imágenes y videos sin límite."</span>
+<span class="k">else</span><span class="p">:</span>
+    <span class="n">response</span> <span class="o">=</span> <span class="n">status_text</span><span class="p">(</span><span class="bp">self</span><span class="o">.</span><span class="n">store</span><span class="o">.</span><span class="n">remaining</span><span class="p">(</span><span class="n">interaction</span><span class="o">.</span><span class="n">user</span><span class="o">.</span><span class="n">id</span><span class="p">,</span> <span class="n">day_key</span><span class="p">()))</span>
+<span class="k">await</span> <span class="n">interaction</span><span class="o">.</span><span class="n">response</span><span class="o">.</span><span class="n">send_message</span><span class="p">(</span><span class="n">response</span><span class="p">,</span> <span class="n">ephemeral</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span></code></pre></details></section><p class="code-note"><span data-en="The bot checks roles before applying the daily limit. Authorized users can grant extra uploads." data-es="El bot revisa los roles antes de aplicar el límite diario. Los usuarios autorizados pueden otorgar envíos extra.">The bot checks roles before applying the daily limit. Authorized users can grant extra uploads.</span></p>
+<a class="back text-action section-end" href="index.html#card-bot"><span data-en="Back to portfolio" data-es="Volver al portfolio">Back to portfolio</span></a></section></main>
+<footer class="wrap">Mouris. · Argentina / UTC−3 <a href="#top"><span data-en="Back to top" data-es="Volver arriba">Back to top</span> ↑</a></footer>
+
+
+
+<script src="app.js"></script>
+</body>
+</html>

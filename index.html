@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<title>Mouris — Portfolio</title>
+<link href="mark.svg" rel="icon">
+<link href="style.css" rel="stylesheet">
+<meta name="description" content="Mouris, independent developer and digital creator in Argentina. Explore interactive 3D models, games, Minecraft mods and tools for Discord and Telegram.">
+<meta name="theme-color" content="#0b1013">
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#top"><img alt="" src="mark.svg">Mouris.</a><nav><a href="#services"><span data-en="Services" data-es="Servicios">Services</span></a><a href="#work"><span data-en="Work" data-es="Proyectos">Work</span></a><a href="#about"><span data-en="About" data-es="Sobre mí">About</span></a><a href="#contact"><span data-en="Contact" data-es="Contacto">Contact</span></a></nav><button aria-label="Change language" id="lang" type="button">ES</button>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-inner">
+<div class="intro">
+<p class="eyebrow"><span data-en="AVAILABLE FOR WORK · REMOTE" data-es="DISPONIBLE · REMOTO">AVAILABLE FOR WORK · REMOTE</span></p>
+<h1>Mouris<span></span>
+</h1>
+<h2><span data-en="Digital solutions for real problems." data-es="Soluciones digitales para problemas reales.">Digital solutions for real problems.</span></h2>
+<p class="muted"><span data-en="Independent developer &amp; digital creator. From small fixes to complete projects." data-es="Desarrollador independiente y creador digital. Desde pequeños arreglos hasta proyectos completos.">Independent developer &amp; digital creator. From small fixes to complete projects.</span></p>
+<div class="actions">
+<a class="btn primary" href="#work"><span data-en="Explore my work" data-es="Ver proyectos">Explore my work</span> ↓</a><a class="btn" href="#contact"><span data-en="Start a project" data-es="Iniciar un proyecto">Start a project</span></a><div class="extra-action"><a class="contact-link" href="#contact"><span data-en="Contact me" data-es="Contactame">Contact me</span></a></div>
+</div>
+</div>
+<div class="player" id="player">
+<canvas aria-label="Interactive green character" height="820" id="avatar" role="button" tabindex="0" width="820"></canvas><button aria-expanded="true" aria-label="Hide or show character" aria-controls="avatar" id="toggle-player" type="button">×</button><div hidden="" id="speech" role="status"></div>
+<p class="hint"><span data-en="DRAG TO ROTATE · TAP TO CHAT" data-es="ARRASTRÁ PARA GIRAR · TOCÁ PARA CHARLAR">DRAG TO ROTATE · TAP TO CHAT</span></p>
+</div>
+</div></section>
+<section class="wrap section" id="services"><p class="eyebrow">01 / <span data-en="WHAT I DO" data-es="QUÉ HAGO">WHAT I DO</span></p>
+<h2><span data-en="Services." data-es="Servicios.">Services.</span></h2>
+<div class="services">
+<article><small>01</small><h3><span data-en="Web Development" data-es="Desarrollo web">Web Development</span></h3>
+<p><span data-en="Websites, landing pages and web apps." data-es="Sitios, landing pages y aplicaciones web.">Websites, landing pages and web apps.</span></p></article>
+<article><small>02</small><h3><span data-en="Software &amp; Apps" data-es="Software y aplicaciones">Software &amp; Apps</span></h3>
+<p><span data-en="Scripts, extensions and custom tools." data-es="Scripts, extensiones y herramientas a medida.">Scripts, extensions and custom tools.</span></p></article>
+<article><small>03</small><h3><span data-en="Automation &amp; Integration" data-es="Automatización e integración">Automation &amp; Integration</span></h3>
+<p><span data-en="Bots, APIs and repetitive workflows." data-es="Bots, APIs y tareas repetitivas.">Bots, APIs and repetitive workflows.</span></p></article>
+<article><small>04</small><h3><span data-en="Fixes &amp; Improvements" data-es="Correcciones y mejoras">Fixes &amp; Improvements</span></h3>
+<p><span data-en="Debugging, testing and new features." data-es="Depuración, pruebas y funcionalidades.">Debugging, testing and new features.</span></p></article>
+<article><small>05</small><h3><span data-en="Game Development" data-es="Videojuegos">Game Development</span></h3>
+<p><span data-en="Games, prototypes and multiplayer mechanics." data-es="Juegos, prototipos y mecánicas multijugador.">Games, prototypes and multiplayer mechanics.</span></p></article>
+<article><small>06</small><h3><span data-en="Minecraft Development" data-es="Desarrollo para Minecraft">Minecraft Development</span></h3>
+<p><span data-en="Mods, datapacks and custom assets." data-es="Mods, datapacks y recursos personalizados.">Mods, datapacks and custom assets.</span></p></article>
+<article><small>07</small><h3><span data-en="Digital Content" data-es="Contenido digital">Digital Content</span></h3>
+<p><span data-en="Video editing, 3D models and digital assets." data-es="Edición de video, modelos 3D y recursos digitales.">Video editing, 3D models and digital assets.</span></p></article>
+<article><small>08</small><h3><span data-en="Custom Solutions" data-es="Soluciones a medida">Custom Solutions</span></h3>
+<p><span data-en="Practical tools for unique needs." data-es="Herramientas prácticas para necesidades particulares.">Practical tools for unique needs.</span></p></article>
+</div></section>
+<section class="wrap section" id="work"><p class="eyebrow">02 / <span data-en="SELECTED WORK" data-es="PROYECTOS">SELECTED WORK</span></p>
+<h2><span data-en="Built to work." data-es="Hecho para funcionar.">Built to work.</span></h2>
+<p class="muted"><span data-en="Explore projects, prototypes and creative work." data-es="Explorá proyectos, prototipos y trabajos creativos.">Explore projects, prototypes and creative work.</span></p>
+<div class="filters">
+<a href="#games"><span data-en="Game Development" data-es="Videojuegos">Game Development</span></a><a href="#minecraft"><span data-en="Minecraft Development" data-es="Minecraft">Minecraft Development</span></a><a href="#automation"><span data-en="Automation &amp; Tools" data-es="Automatización y herramientas">Automation &amp; Tools</span></a><a href="#creative"><span data-en="Creative Work" data-es="Trabajo creativo">Creative Work</span></a>
+</div>
+<section class="project-group" id="games"><h3 class="group-title"><span data-en="Game Development" data-es="Videojuegos">Game Development</span></h3>
+<article class="project-summary" id="card-winter"><div class="project-media">
+<a class="main-preview winter-cover" href="project-winter.html" aria-label="The aurora above the snowy ruins." data-aria-label-en="The aurora above the snowy ruins." data-aria-label-es="La aurora sobre las ruinas nevadas."><img loading="lazy" src="assets/winter/dream.webp" data-alt-en="The aurora above the snowy ruins." data-alt-es="La aurora sobre las ruinas nevadas." alt="The aurora above the snowy ruins." decoding="async"></a><div class="thumbs evidence-thumbs">
+<a href="project-winter.html#photo-2" aria-label="The dragon arrives at the island." data-aria-label-en="The dragon arrives at the island." data-aria-label-es="El dragón llega a la isla."><img loading="lazy" src="assets/winter/flight.webp" data-alt-en="The dragon arrives at the island." data-alt-es="El dragón llega a la isla." alt="The dragon arrives at the island." decoding="async"></a><a href="project-winter.html#photo-3" aria-label="A conversation with the dragon." data-aria-label-en="A conversation with the dragon." data-aria-label-es="Una conversación con el dragón."><img loading="lazy" src="assets/winter/talk.webp" data-alt-en="A conversation with the dragon." data-alt-es="Una conversación con el dragón." alt="A conversation with the dragon." decoding="async"></a><a href="project-winter.html#photo-4" aria-label="An aerial view of the island on the title screen." data-aria-label-en="An aerial view of the island on the title screen." data-aria-label-es="Vista aérea de la isla en la pantalla de inicio."><img loading="lazy" src="assets/winter/menu.webp" data-alt-en="An aerial view of the island on the title screen." data-alt-es="Vista aérea de la isla en la pantalla de inicio." alt="An aerial view of the island on the title screen." decoding="async"></a>
+</div>
+<a class="back" href="project-winter.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-winter.html"><span data-en="An Echo of Another Winter" data-es="El eco de otro invierno">An Echo of Another Winter</span></a></h3>
+<p><span data-en="A first-person adventure in snowy ruins, with dialogue and a dragon." data-es="Aventura en primera persona entre ruinas nevadas, con diálogos y un dragón.">A first-person adventure in snowy ruins, with dialogue and a dragon.</span></p>
+<div class="tool-tags"><span>GDevelop</span></div>
+</div></article><article class="project-summary" id="card-fixship"><div class="project-media">
+<div class="walk-stage">
+<a class="walk-link" href="project-fixship.html" data-aria-label-en="Explore FixShip" data-aria-label-es="Ver FixShip" aria-label="Explore FixShip"><img class="walk-fallback" alt="FixShip" src="assets/fixship/game.webp" loading="lazy" decoding="async"><canvas class="walk-canvas" width="700" height="438" role="img" data-aria-label-en="Walking astronaut from FixShip" data-aria-label-es="Astronauta de FixShip caminando" aria-label="Walking astronaut from FixShip"></canvas></a><button type="button" class="walk-pause" aria-label="Pause walk and rotation" hidden><i aria-hidden="true"></i></button>
+</div>
+<div class="thumbs evidence-thumbs">
+<a href="project-fixship.html#photo-1" aria-label="Early in-game view of the astronaut and ship lighting." data-aria-label-en="Early in-game view of the astronaut and ship lighting." data-aria-label-es="Vista temprana del astronauta y la iluminación de la nave dentro del juego."><img loading="lazy" src="assets/fixship/game.webp" data-alt-en="Early in-game view of the astronaut and ship lighting." data-alt-es="Vista temprana del astronauta y la iluminación de la nave dentro del juego." alt="Early in-game view of the astronaut and ship lighting." decoding="async"></a><a href="project-fixship.html#photo-2" aria-label="Ship layout in the GDevelop 3D editor." data-aria-label-en="Ship layout in the GDevelop 3D editor." data-aria-label-es="Distribución de la nave en el editor 3D de GDevelop."><img loading="lazy" src="assets/fixship/level.webp" data-alt-en="Ship layout in the GDevelop 3D editor." data-alt-es="Distribución de la nave en el editor 3D de GDevelop." alt="Ship layout in the GDevelop 3D editor." decoding="async"></a><a href="project-fixship.html#photo-3" aria-label="Lighting and character placement tests." data-aria-label-en="Lighting and character placement tests." data-aria-label-es="Pruebas de iluminación y ubicación de personajes."><img loading="lazy" src="assets/fixship/lighting.webp" data-alt-en="Lighting and character placement tests." data-alt-es="Pruebas de iluminación y ubicación de personajes." alt="Lighting and character placement tests." decoding="async"></a><a href="project-fixship.html#photo-4" aria-label="An early prototype of FixShip." data-aria-label-en="An early prototype of FixShip." data-aria-label-es="Un prototipo muy temprano de FixShip."><img loading="lazy" src="assets/fixship/prototype.gif" data-alt-en="An early prototype of FixShip." data-alt-es="Un prototipo muy temprano de FixShip." alt="An early prototype of FixShip." decoding="async"></a>
+</div>
+<a class="back" href="project-fixship.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-fixship.html"><span data-en="FixShip" data-es="FixShip">FixShip</span></a></h3>
+<p><span data-en="A space-themed game prototype with original 3D assets." data-es="Prototipo espacial con recursos 3D originales.">A space-themed game prototype with original 3D assets.</span></p>
+<div class="tool-tags">
+<span>GDevelop</span><span>Blockbench</span>
+</div>
+</div></article><article class="project-summary" id="card-slender"><div class="project-media">
+<a class="main-preview slender-cover" href="project-slender.html" aria-label="Watching the enemy from behind a tree on the forest trail." data-aria-label-en="Watching the enemy from behind a tree on the forest trail." data-aria-label-es="El enemigo en el sendero del bosque, visto desde atrás de un árbol."><img loading="lazy" src="assets/slender/forest.webp" data-alt-en="Watching the enemy from behind a tree on the forest trail." data-alt-es="El enemigo en el sendero del bosque, visto desde atrás de un árbol." alt="Watching the enemy from behind a tree on the forest trail." decoding="async"></a><div class="thumbs evidence-thumbs">
+<a href="project-slender.html#photo-2" aria-label="Two game instances during an early peer-to-peer synchronization test." data-aria-label-en="Two game instances during an early peer-to-peer synchronization test." data-aria-label-es="Dos instancias del juego durante una prueba temprana de sincronización P2P."><img loading="lazy" src="assets/slender/p2p.webp" data-alt-en="Two game instances during an early peer-to-peer synchronization test." data-alt-es="Dos instancias del juego durante una prueba temprana de sincronización P2P." alt="Two game instances during an early peer-to-peer synchronization test." decoding="async"></a><a href="project-slender.html#photo-3" aria-label="Checking how each player appears in the other instance." data-aria-label-en="Checking how each player appears in the other instance." data-aria-label-es="Prueba de cómo aparece cada jugador en la otra instancia."><img loading="lazy" src="assets/slender/players.webp" data-alt-en="Checking how each player appears in the other instance." data-alt-es="Prueba de cómo aparece cada jugador en la otra instancia." alt="Checking how each player appears in the other instance." decoding="async"></a><a href="project-slender.html#photo-4" aria-label="Character rigging test." data-aria-label-en="Character rigging test." data-aria-label-es="Prueba de rigging del personaje."><img loading="lazy" src="assets/slender/rig.webp" data-alt-en="Character rigging test." data-alt-es="Prueba de rigging del personaje." alt="Character rigging test." decoding="async"></a>
+</div>
+<a class="back" href="project-slender.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-slender.html"><span data-en="SlenderTung" data-es="SlenderTung">SlenderTung</span></a></h3>
+<p><span data-en="A 3D multiplayer prototype with peer-to-peer synchronization." data-es="Prototipo multijugador 3D con sincronización P2P.">A 3D multiplayer prototype with peer-to-peer synchronization.</span></p>
+<div class="tool-tags">
+<span>GDevelop</span><span>THNK</span>
+</div>
+</div></article></section><section class="project-group" id="minecraft"><h3 class="group-title"><span data-en="Minecraft Development" data-es="Minecraft">Minecraft Development</span></h3>
+<article class="project-summary" id="card-hardcore"><div class="project-media">
+<a class="main-preview hardcore-cover" href="project-hardcore.html" aria-label="A barrage of arrows from just one skeleton." data-aria-label-en="A barrage of arrows from just one skeleton." data-aria-label-es="Una lluvia de flechas de un solo esqueleto."><img loading="lazy" src="assets/work/cave.webp" data-alt-en="A barrage of arrows from just one skeleton." data-alt-es="Una lluvia de flechas de un solo esqueleto." alt="A barrage of arrows from just one skeleton." decoding="async"></a><div class="thumbs evidence-thumbs">
+<a href="project-hardcore.html#photo-2" aria-label="Lightning, even without a storm." data-aria-label-en="Lightning, even without a storm." data-aria-label-es="Un rayo, incluso sin tormenta."><img loading="lazy" src="assets/work/storm.webp" data-alt-en="Lightning, even without a storm." data-alt-es="Un rayo, incluso sin tormenta." alt="Lightning, even without a storm." decoding="async"></a><a href="project-hardcore.html#photo-3" aria-label="Wardens riding horses during a mob behavior test." data-aria-label-en="Wardens riding horses during a mob behavior test." data-aria-label-es="Wardens a caballo durante una prueba de comportamiento de criaturas."><img loading="lazy" src="assets/work/warden.webp" data-alt-en="Wardens riding horses during a mob behavior test." data-alt-es="Wardens a caballo durante una prueba de comportamiento de criaturas." alt="Wardens riding horses during a mob behavior test." decoding="async"></a>
+</div>
+<a class="back" href="project-hardcore.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-hardcore.html"><span data-en="Hardcore Overhaul" data-es="Hardcore Overhaul">Hardcore Overhaul</span></a></h3>
+<p><span data-en="A mod that changes vanilla mobs and survival mechanics." data-es="Mod que modifica criaturas y mecánicas de supervivencia.">A mod that changes vanilla mobs and survival mechanics.</span></p>
+<div class="tool-tags">
+<span>MCreator</span><span>NeoForge</span>
+</div>
+</div></article><article class="project-summary" id="card-bloom"><div class="project-media">
+<a class="main-preview bloom-cover" href="project-bloom.html" aria-label="The cyan flower after the seed has been revived." data-aria-label-en="The cyan flower after the seed has been revived." data-aria-label-es="La flor celeste después de revivir la semilla."><img loading="lazy" src="assets/work/bloom.webp" data-alt-en="The cyan flower after the seed has been revived." data-alt-es="La flor celeste después de revivir la semilla." alt="The cyan flower after the seed has been revived." decoding="async"></a><div class="quest-links bloom-links">
+<a href="project-bloom.html#eco-shears" data-aria-label-en="Eco Shears" data-aria-label-es="Tijeras de eco" aria-label="Eco Shears" data-title-en="Eco Shears" data-title-es="Tijeras de eco" title="Eco Shears"><img loading="lazy" alt="" src="assets/work/shears.png" decoding="async"></a><a href="project-bloom.html#remains" data-aria-label-en="Ancient Plant Remains" data-aria-label-es="Restos vegetales antiguos" aria-label="Ancient Plant Remains" data-title-en="Ancient Plant Remains" data-title-es="Restos vegetales antiguos" title="Ancient Plant Remains"><img loading="lazy" alt="" src="assets/work/green_dye.png" decoding="async"></a><a href="project-bloom.html#finder-hoe" data-aria-label-en="Finder Hoe" data-aria-label-es="Azada buscadora" aria-label="Finder Hoe" data-title-en="Finder Hoe" data-title-es="Azada buscadora" title="Finder Hoe"><img loading="lazy" alt="" src="assets/work/netherite_hoe.png" decoding="async"></a><a href="project-bloom.html#axe" data-aria-label-en="Axe of Undying" data-aria-label-es="Hacha de la inmortalidad" aria-label="Axe of Undying" data-title-en="Axe of Undying" data-title-es="Hacha de la inmortalidad" title="Axe of Undying"><img loading="lazy" alt="" src="assets/work/golden_axe.png" decoding="async"></a><a href="project-bloom.html#seed" data-aria-label-en="Forgotten Seed" data-aria-label-es="Semilla olvidada" aria-label="Forgotten Seed" data-title-en="Forgotten Seed" data-title-es="Semilla olvidada" title="Forgotten Seed"><img loading="lazy" alt="" src="assets/work/wheat_seeds.png" decoding="async"></a><a href="project-bloom.html#cyan-flower" data-aria-label-en="Cyan Flower" data-aria-label-es="Flor celeste" aria-label="Cyan Flower" data-title-en="Cyan Flower" data-title-es="Flor celeste" title="Cyan Flower"><img loading="lazy" alt="" src="assets/work/flower_rose_blue.png" decoding="async"></a>
+</div>
+<a class="back" href="project-bloom.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-bloom.html"><span data-en="Once in Bloom" data-es="Once in Bloom">Once in Bloom</span></a></h3>
+<p><span data-en="Bring a forgotten flower back to life with six items and nine custom advancements." data-es="Reviví una flor olvidada con seis objetos y nueve logros personalizados.">Bring a forgotten flower back to life with six items and nine custom advancements.</span></p>
+<div class="tool-tags">
+<span>MCreator</span><span>NeoForge</span>
+</div>
+<a class="back" href="project-bloom.html#photo-2"><span data-en="View advancement tree" data-es="Ver árbol de logros">View advancement tree</span></a>
+</div></article><article class="project-summary" id="card-golden"><div class="project-media">
+<a class="main-preview golden-cover" href="project-golden.html" aria-label="The golden chicken during development." data-aria-label-en="The golden chicken during development." data-aria-label-es="La gallina dorada durante el desarrollo."><img loading="lazy" src="assets/golden/chicken.webp" data-alt-en="The golden chicken during development." data-alt-es="La gallina dorada durante el desarrollo." alt="The golden chicken during development." decoding="async"></a><div class="thumbs evidence-thumbs"><a href="project-golden.html#photo-2" aria-label="A custom crafting mechanic in the prototype." data-aria-label-en="A custom crafting mechanic in the prototype." data-aria-label-es="Una mecánica de crafteo personalizada del prototipo."><img loading="lazy" src="assets/golden/recipe.webp" data-alt-en="A custom crafting mechanic in the prototype." data-alt-es="Una mecánica de crafteo personalizada del prototipo." alt="A custom crafting mechanic in the prototype." decoding="async"></a></div>
+<a class="back" href="project-golden.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-golden.html"><span data-en="Goldencock" data-es="Goldencock">Goldencock</span></a></h3>
+<p><span data-en="A speedrun Minecraft challenge with a persistent personal record." data-es="Un desafío de speedrun en Minecraft que guarda tu récord personal.">A speedrun Minecraft challenge with a persistent personal record.</span></p>
+<div class="tool-tags"><span>MCreator</span></div>
+</div></article><article class="project-summary" id="card-armorless"><div class="project-media">
+<a class="main-preview armorless-cover" href="project-armorless.html" aria-label="The starting advancement branches into four challenges." data-aria-label-en="The starting advancement branches into four challenges." data-aria-label-es="A partir del logro inicial se abren los cuatro desafíos."><img loading="lazy" src="assets/work/armorless-tree.webp" data-alt-en="The starting advancement branches into four challenges." data-alt-es="A partir del logro inicial se abren los cuatro desafíos." alt="The starting advancement branches into four challenges." decoding="async"></a><div class="quest-links armorless-links">
+<a href="project-armorless.html#bosses" data-aria-label-en="Bosses" data-aria-label-es="Jefes" aria-label="Bosses" data-title-en="Bosses" data-title-es="Jefes" title="Bosses"><img loading="lazy" alt="" src="assets/quest/dragon.png" decoding="async"></a><a href="project-armorless.html#biomes" data-aria-label-en="Biomes" data-aria-label-es="Biomas" aria-label="Biomes" data-title-en="Biomes" data-title-es="Biomas" title="Biomes"><img loading="lazy" alt="" src="assets/quest/grass.png" decoding="async"></a><a href="project-armorless.html#mining" data-aria-label-en="Mining" data-aria-label-es="Minería" aria-label="Mining" data-title-en="Mining" data-title-es="Minería" title="Mining"><img loading="lazy" alt="" src="assets/quest/diamond_block.png" decoding="async"></a><a href="project-armorless.html#finale" data-aria-label-en="Finale" data-aria-label-es="Final" aria-label="Finale" data-title-en="Finale" data-title-es="Final" title="Finale"><img loading="lazy" alt="" src="assets/quest/potato.png" decoding="async"></a>
+</div>
+<a class="back" href="project-armorless.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-armorless.html"><span data-en="Armorless Ultra Hardcore" data-es="Hardcore en Bolas">Armorless Ultra Hardcore</span></a></h3>
+<p><span data-en="One life, no armor and four challenges. The last one involves a Warden and a potato." data-es="Una vida, sin armadura y con cuatro desafíos. Para el último necesitás un Warden y una papa.">One life, no armor and four challenges. The last one involves a Warden and a potato.</span></p>
+<div class="tool-tags"><span>Datapack</span></div>
+</div></article><article class="project-summary" id="card-token"><div class="project-media">
+<a class="main-preview token-cover" href="project-token.html#photo-3"><img loading="lazy" src="assets/token/found.webp" alt="A burst of particles announces the Pirate Token." data-alt-en="A burst of particles announces the Pirate Token." data-alt-es="Una explosión de partículas anuncia el Token Pirata." decoding="async"></a>
+<div class="thumbs evidence-thumbs"><a href="project-token.html#photo-1"><img loading="lazy" src="assets/token/chest.webp" alt="The chest hiding the Pirate Token." data-alt-en="The chest hiding the Pirate Token." data-alt-es="El cofre que esconde el Token Pirata." decoding="async"></a>
+<a href="project-token.html#photo-2"><img loading="lazy" src="assets/token/break.webp" alt="Breaking the chest to reveal what’s inside." data-alt-en="Breaking the chest to reveal what’s inside." data-alt-es="Rompiendo el cofre para descubrir qué hay adentro." decoding="async"></a>
+<a href="project-token.html#photo-4"><img loading="lazy" src="assets/token/drop.webp" alt="The token drops where the chest stood." data-alt-en="The token drops where the chest stood." data-alt-es="El token aparece en el lugar del cofre." decoding="async"></a>
+<a href="project-token.html#photo-5"><img loading="lazy" src="assets/token/token.webp" alt="The custom token in the player’s hand." data-alt-en="The custom token in the player’s hand." data-alt-es="El token personalizado en la mano del jugador." decoding="async"></a></div>
+<a class="back" href="project-token.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-token.html"><span data-en="Fortnite Token Mod" data-es="Fortnite Token Mod">Fortnite Token Mod</span></a></h3>
+<p><span data-en="A Minecraft treasure hunt inspired by Fortnite. Break the chest to find the Pirate Token." data-es="Una búsqueda del tesoro en Minecraft inspirada en Fortnite. Rompé el cofre para encontrar el Token Pirata.">A Minecraft treasure hunt inspired by Fortnite. Break the chest to find the Pirate Token.</span></p>
+<div class="tool-tags"><span>MCreator</span></div>
+</div></article></section><section class="project-group" id="automation"><h3 class="group-title"><span data-en="Automation &amp; Tools" data-es="Automatización y herramientas">Automation &amp; Tools</span></h3>
+<article class="project-summary" id="card-bot"><div class="project-media">
+<a class="main-preview bot-pair" href="project-bot.html" data-aria-label-en="Explore BotLith" data-aria-label-es="Ver BotLith" aria-label="Explore BotLith"><img loading="lazy" src="assets/bot/quota.webp" data-alt-en="The /imagenes command shows the remaining daily quota and the reset time." data-alt-es="El comando /imagenes muestra cuántas imágenes quedan y cuándo se renueva la cuota." alt="The /imagenes command shows the remaining daily quota and the reset time." decoding="async"><img loading="lazy" src="assets/bot/invite.webp" data-alt-en="A private reply to /invitacion. The invite code is hidden." data-alt-es="Respuesta privada a /invitacion. El código de invitación está oculto." alt="A private reply to /invitacion. The invite code is hidden." decoding="async"></a><a class="back" href="project-bot.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-bot.html"><span data-en="BotLith" data-es="BotLith">BotLith</span></a></h3>
+<p><span data-en="A Discord bot for community commands and image limits." data-es="Bot de Discord para comandos y límites de imágenes.">A Discord bot for community commands and image limits.</span></p>
+<div class="tool-tags">
+<span>Python</span><span>discord.py</span>
+</div>
+</div></article><article class="project-summary" id="card-chef"><div class="project-media">
+<a class="main-preview chef-pair" href="project-chef.html" data-aria-label-en="Explore NotiChef" data-aria-label-es="Ver NotiChef" aria-label="Explore NotiChef"><figure><img loading="lazy" src="assets/chef/alert.webp" data-alt-en="Excerpt from the incoming email" data-alt-es="Fragmento del correo recibido" alt="Excerpt from the incoming email" decoding="async"><figcaption>Gmail · 12:16</figcaption></figure><figure><img loading="lazy" src="assets/chef/telegram.webp" data-alt-en="Telegram · 12:17" data-alt-es="Telegram · 12:17" alt="Telegram · 12:17" decoding="async"><figcaption>Telegram · 12:17</figcaption></figure></a><a class="back" href="project-chef.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-chef.html"><span data-en="NotiChef" data-es="NotiChef">NotiChef</span></a></h3>
+<p><span data-en="An automation that forwards relevant Gmail messages to Telegram." data-es="Automatización que reenvía correos relevantes de Gmail a Telegram.">An automation that forwards relevant Gmail messages to Telegram.</span></p>
+<div class="tool-tags">
+<span>Apps Script</span><span>Gmail</span><span>Telegram</span>
+</div>
+</div></article></section><section class="project-group" id="creative"><h3 class="group-title"><span data-en="Creative Work" data-es="Trabajo creativo">Creative Work</span></h3>
+<article class="project-summary skin-preview" id="card-skins"><div class="project-media">
+<a class="main-preview skins-cover" href="project-skins.html" aria-label="Forest green adventurer" data-aria-label-en="Forest green adventurer" data-aria-label-es="Aventurero de verde"><img loading="lazy" src="assets/skins/forest.webp" data-alt-en="Forest green adventurer" data-alt-es="Aventurero de verde" alt="Forest green adventurer" decoding="async"></a><div class="thumbs evidence-thumbs">
+<a href="project-skins.html#photo-2" aria-label="Teal armor with ember details" data-aria-label-en="Teal armor with ember details" data-aria-label-es="Armadura turquesa con detalles de fuego"><img loading="lazy" src="assets/skins/ember.webp" data-alt-en="Teal armor with ember details" data-alt-es="Armadura turquesa con detalles de fuego" alt="Teal armor with ember details" decoding="async"></a><a href="project-skins.html#photo-3" aria-label="Blue jacket and a split mask" data-aria-label-en="Blue jacket and a split mask" data-aria-label-es="Campera azul y media máscara"><img loading="lazy" src="assets/skins/gold.webp" data-alt-en="Blue jacket and a split mask" data-alt-es="Campera azul y media máscara" alt="Blue jacket and a split mask" decoding="async"></a><a href="project-skins.html#photo-4" aria-label="Red and yellow jester" data-aria-label-en="Red and yellow jester" data-aria-label-es="Bufón rojo y amarillo"><img loading="lazy" src="assets/skins/jester.webp" data-alt-en="Red and yellow jester" data-alt-es="Bufón rojo y amarillo" alt="Red and yellow jester" decoding="async"></a><a href="project-skins.html#photo-5" aria-label="Mushroom cap and removable cape" data-aria-label-en="Mushroom cap and removable cape" data-aria-label-es="Sombrero de hongo y capa desmontable"><img loading="lazy" src="assets/skins/mushroom.webp" data-alt-en="Mushroom cap and removable cape" data-alt-es="Sombrero de hongo y capa desmontable" alt="Mushroom cap and removable cape" decoding="async"></a><a href="project-skins.html#photo-6" aria-label="Safari hat and green shirt" data-aria-label-en="Safari hat and green shirt" data-aria-label-es="Sombrero de explorador y remera verde"><img loading="lazy" src="assets/skins/scout.webp" data-alt-en="Safari hat and green shirt" data-alt-es="Sombrero de explorador y remera verde" alt="Safari hat and green shirt" decoding="async"></a>
+</div>
+<a class="back" href="project-skins.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-skins.html"><span data-en="Custom Minecraft Skins" data-es="Skins personalizadas">Custom Minecraft Skins</span></a></h3>
+<p><span data-en="Custom pixel-art characters with layered details." data-es="Personajes pixel art personalizados con detalles en capas.">Custom pixel-art characters with layered details.</span></p>
+<div class="tool-tags"><span>Pixel art</span></div>
+</div></article><article class="project-summary" id="card-models"><div class="project-media main-model">
+<div class="studio">
+<div class="actors" role="group" aria-label="Choose a model" data-aria-label-en="Choose a model" data-aria-label-es="Elegí un modelo">
+<button data-model="mouris" type="button" aria-pressed="true">Mouris</button>
+<button data-model="astro" type="button"><span data-en="Astronaut" data-es="Astronauta">Astronaut</span></button>
+<button data-model="moth" type="button">Polypolilla</button>
+</div>
+<canvas aria-label="Rotate the model" id="model" tabindex="0"></canvas><div>
+<button id="zoom-out" type="button">−</button><button id="reset-view" type="button"><span data-en="Reset" data-es="Restablecer">Reset</span></button><button id="zoom-in" type="button">+</button>
+</div>
+<div id="clips" role="group" aria-label="Animation" data-aria-label-en="Animation" data-aria-label-es="Animación">
+<button data-actor="mouris" data-clip="dance" type="button"><span data-en="Dance" data-es="Baile">Dance</span></button>
+<button data-actor="mouris" data-clip="cry" type="button"><span data-en="Cry" data-es="Llanto">Cry</span></button>
+<button data-actor="astro" data-clip="idle" type="button"><span data-en="Idle" data-es="Reposo">Idle</span></button>
+<button data-actor="astro" data-clip="walk" type="button"><span data-en="Walk" data-es="Caminar">Walk</span></button>
+<button data-actor="astro" data-clip="jump" type="button"><span data-en="Jump" data-es="Saltar">Jump</span></button>
+<button id="pause" type="button"><svg fill="currentColor" height="12" width="12"><defs><path d="M1 0L12 6L1 12Z" id="play"></path><path d="M1 0H5V12H1ZM7 0H11V12H7Z" id="pause-glyph"></path></defs><use href="#play"></use></svg></button>
+</div>
+</div>
+<p class="model-note" id="model-note" aria-live="polite"></p>
+<a class="back" href="project-models.html"><span data-en="Explore project" data-es="Ver proyecto">Explore project</span> ↗</a>
+</div>
+<div class="project-copy">
+<h3><a href="project-models.html"><span data-en="Models &amp; Animation" data-es="Modelos y animación">Models &amp; Animation</span></a></h3>
+<p><span data-en="Original 3D models and animation experiments." data-es="Modelos 3D originales y experimentos de animación.">Original 3D models and animation experiments.</span></p>
+<div class="tool-tags"><span>JavaScript</span><span>Blockbench</span></div>
+</div></article></section></section>
+<section class="wrap section" id="process"><p class="eyebrow">03 / <span data-en="PROCESS" data-es="PROCESO">PROCESS</span></p>
+<h2><span data-en="How I work." data-es="Cómo trabajo.">How I work.</span></h2>
+<div class="services process">
+<article><small>01</small><h3><span data-en="Understand" data-es="Entender">Understand</span></h3>
+<p><span data-en="Clarify the problem and feasibility." data-es="Aclarar el problema y su viabilidad.">Clarify the problem and feasibility.</span></p></article>
+<article><small>02</small><h3><span data-en="Plan" data-es="Planificar">Plan</span></h3>
+<p><span data-en="Agree on scope, budget and timing." data-es="Acordar alcance, presupuesto y plazo.">Agree on scope, budget and timing.</span></p></article>
+<article><small>03</small><h3><span data-en="Build" data-es="Construir">Build</span></h3>
+<p><span data-en="Implement and communicate progress." data-es="Implementar y comunicar avances.">Implement and communicate progress.</span></p></article>
+<article><small>04</small><h3><span data-en="Test &amp; Deliver" data-es="Probar y entregar">Test &amp; Deliver</span></h3>
+<p><span data-en="Check the agreed functionality." data-es="Comprobar el funcionamiento acordado.">Check the agreed functionality.</span></p></article>
+</div></section>
+<section class="wrap section" id="about"><canvas aria-hidden="true" id="still" width="520" height="520"></canvas><p class="eyebrow">04 / <span data-en="ABOUT" data-es="SOBRE MÍ">ABOUT</span></p>
+<h2><span data-en="I'm Mouris." data-es="Soy Mouris.">I'm Mouris.</span></h2>
+<p class="about-copy"><span data-en="Independent digital creator based in Argentina. I enjoy building practical tools, interactive experiences and creative projects. I work remotely in English and Spanish, evaluating each project on its own requirements." data-es="Creador digital independiente de Argentina. Me gusta construir herramientas prácticas, experiencias interactivas y proyectos creativos. Trabajo de forma remota en inglés y español, evaluando los requisitos de cada proyecto.">Independent digital creator based in Argentina. I enjoy building practical tools, interactive experiences and creative projects. I work remotely in English and Spanish, evaluating each project on its own requirements.</span></p>
+<p class="eyebrow"><span data-en="TOOLS I HAVE USED" data-es="HERRAMIENTAS QUE HE UTILIZADO">TOOLS I HAVE USED</span></p>
+<div class="tags">GDevelop · MCreator · Blockbench · Google Apps Script · Vegas Pro · HTML / CSS / JavaScript · <span data-en="and more" data-es="y más">and more</span>
+</div></section>
+<section class="wrap section" id="contact"><p class="eyebrow">05 / <span data-en="CONTACT" data-es="CONTACTO">CONTACT</span></p>
+<h2><span data-en="Let's work together." data-es="Trabajemos juntos.">Let's work together.</span></h2>
+<div class="direct-contact">
+<p><span data-en="Feel free to email me directly." data-es="Podés escribirme directamente por correo.">Feel free to email me directly.</span></p>
+<div class="email-row">
+<a href="mailto:bymouris@gmail.com">bymouris@gmail.com</a><button id="copy-email" type="button"><span data-en="Copy email" data-es="Copiar correo">Copy email</span></button><span id="copy-status" role="status"></span>
+</div>
+</div>
+<p class="muted"><span data-en="Or tell me about your project using the form below." data-es="O contame sobre tu proyecto usando el formulario de abajo.">Or tell me about your project using the form below.</span></p>
+<form id="contact-form" method="post">
+<input class="filter-field" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label><span data-en="Name" data-es="Nombre">Name</span><input name="name" maxlength="90" autocomplete="name" required=""></label><label>Email<input name="email" maxlength="254" autocomplete="email" required="" type="email"></label><label><span data-en="Service" data-es="Servicio">Service</span><select name="service"><option data-en="Web Development" data-es="Desarrollo web">Web Development</option>
+<option data-en="Software &amp; Apps" data-es="Software y aplicaciones">Software &amp; Apps</option>
+<option data-en="Automation &amp; Integration" data-es="Automatización e integración">Automation &amp; Integration</option>
+<option data-en="Fixes &amp; Improvements" data-es="Correcciones y mejoras">Fixes &amp; Improvements</option>
+<option data-en="Game Development" data-es="Videojuegos">Game Development</option>
+<option data-en="Minecraft Development" data-es="Desarrollo para Minecraft">Minecraft Development</option>
+<option data-en="Digital Content" data-es="Contenido digital">Digital Content</option>
+<option data-en="Custom Solutions" data-es="Soluciones a medida">Custom Solutions</option></select></label><label><span data-en="Budget (optional)" data-es="Presupuesto (opcional)">Budget (optional)</span><input name="budget" maxlength="80"></label><label class="wide"><span data-en="Project description" data-es="Descripción del proyecto">Project description</span><textarea name="message" maxlength="3500" required="" rows="5"></textarea></label><button id="submit-inquiry" disabled class="btn primary" type="submit"><span data-en="Preview inquiry" data-es="Previsualizar consulta">Preview inquiry</span></button><p id="delivery-note" class="muted wide"><span data-en="Preview your message, then send it from your email app." data-es="Revisá tu mensaje y envialo desde tu aplicación de correo.">Preview your message, then send it from your email app.</span></p>
+<div class="wide" role="status" aria-live="polite" id="form-status" tabindex="-1"></div>
+<a class="btn wide" hidden="" id="draft"><span data-en="Open email draft" data-es="Abrir borrador de correo">Open email draft</span></a><pre class="wide" hidden="" id="result"></pre>
+</form></section></main>
+<footer class="wrap">Mouris. · Argentina / UTC−3 <a href="#top"><span data-en="Back to top" data-es="Volver arriba">Back to top</span> ↑</a></footer>
+
+<script src="assets/models/geometry.js"></script>
+<script src="mouris.js"></script>
+<script src="render.js"></script>
+<script src="player.js"></script>
+<script src="contact-config.js"></script>
+<script src="app.js"></script>
+<script src="studio.js"></script>
+<script src="walk.js"></script>
+</body>
+</html>
